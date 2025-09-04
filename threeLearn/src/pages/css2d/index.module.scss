@@ -1,0 +1,11 @@
+.borderImageClipPath {
+   width: 140px;
+    height: 80px;
+    border-radius: 100px; 
+    background: conic-gradient(#ff00fa, #fe3, #0f3, #ff00fa);
+    padding: 1px;
+    -webkit-mask: 
+        linear-gradient(#fff 0 100%) content-box,
+        linear-gradient(#fff 0 100%);
+    -webkit-mask-composite: xor;
+}

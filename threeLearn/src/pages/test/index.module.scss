@@ -1,0 +1,22 @@
+.testContainer {
+  svg {
+    width: 500px;
+    height: 500px;
+  }
+
+  .centerBall {
+    fill: #3498db;
+    filter: drop-shadow(0 0 10px rgba(52, 152, 219, 0.7));
+  }
+
+  .orbitingBall {
+    fill: #e74c3c;
+    opacity: 1;
+    filter: drop-shadow(0 0 5px rgba(231, 76, 60, 0.7));
+  }
+
+  .trail {
+    fill: #e74c3c;
+    opacity: 0.2;
+  }
+}
