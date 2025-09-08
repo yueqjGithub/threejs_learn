@@ -45,8 +45,8 @@ export const generateTerrain = (scene: THREE.Scene) => {
   // 创建平面几何体
   const width = 200;
   const height = 200;
-  const widthSegments = 50;
-  const heightSegments = 50;
+  const widthSegments = 200;
+  const heightSegments = 200;
 
   const geometry = new THREE.PlaneGeometry(
     width,
