@@ -15,6 +15,7 @@ import KeyboardPage from "./pages/keyboard"
 import TouchPage from "./pages/touch"
 import CannonPage from "./pages/cannon"
 import CannonTwoPage from "./pages/cannonTwo"
+import ShaderPage from "./pages/shader"
 
 const _Router = {
   HOME: "HOME",
@@ -38,10 +39,12 @@ const _Router = {
   CANNON: 'CANNON',
   /** CANNON2 */
   CANNON_TWO: 'CANNON_TWO',
+  /** THREE-SHADER */
+  SHADDER: "SHADDER",
 } as const
 
 function App() {
-  const [selfRouter, setSelfRouter] = useState<typeof _Router[keyof typeof _Router]>(_Router.CANNON_TWO)
+  const [selfRouter, setSelfRouter] = useState<typeof _Router[keyof typeof _Router]>(_Router.SHADDER)
   return (
     <div className="w-screen h-screen flex flex-col justify-start items-start">
       <div className="w-full">
@@ -60,6 +63,7 @@ function App() {
         <Button variant={"destructive"} onClick={() => setSelfRouter(_Router.TOUCH)}>TOUCH</Button>
         <Button variant={"destructive"} onClick={() => setSelfRouter(_Router.CANNON)}>CANNON</Button>
         <Button variant={"destructive"} onClick={() => setSelfRouter(_Router.CANNON_TWO)}>CANNON_TWO</Button>
+        <Button variant={"destructive"} onClick={() => setSelfRouter(_Router.SHADDER)}>SHADDER</Button>
       </div>
       <div className="w-full flex-1">
         {
@@ -135,6 +139,11 @@ function App() {
         {
           selfRouter === _Router.CANNON_TWO && (
             <CannonTwoPage></CannonTwoPage>
+          )
+        }
+        {
+          selfRouter === _Router.SHADDER && (
+            <ShaderPage></ShaderPage>
           )
         }
       </div>
